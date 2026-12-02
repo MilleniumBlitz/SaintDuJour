@@ -1,6 +1,8 @@
 # Environnement virtuel
 venv/
 .env/
+__pycache__/
 
 *.log
 .env
+/prod env.txt
